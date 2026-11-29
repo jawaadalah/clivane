@@ -20,6 +20,7 @@
   <img src="https://img.shields.io/badge/selftest-21%2F21%20passing-brightgreen" alt="selftest">
 </p>
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/jawaadalah-clivane-fwvmv8?v=bd6abd1496decca3c20af932901e28a6)](https://m8ven.ai/mcp/jawaadalah-clivane-fwvmv8?s=readme)
 ---
 
 ## What is clivane?
