@@ -18,10 +18,15 @@
   <img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="Apache-2.0">
   <img src="https://img.shields.io/badge/version-2.0.0-orange" alt="v2.0.0">
   <img src="https://img.shields.io/badge/selftest-21%2F21%20passing-brightgreen" alt="selftest">
+  <img src="https://github.com/jawaadalah/clivane/actions/workflows/ci.yml/badge.svg" alt="CI">
 </p>
 
 [![M8ven Score](https://m8ven.ai/badge/mcp/jawaadalah-clivane-fwvmv8?v=bd6abd1496decca3c20af932901e28a6)](https://m8ven.ai/mcp/jawaadalah-clivane-fwvmv8?s=readme)
 ---
+
+<p align="center">
+  <img src="assets/demo.gif" alt="clivane forge demo" width="860">
+</p>
 
 ## What is clivane?
 
@@ -62,6 +67,15 @@ git clone https://github.com/jawaadalah/clivane
 cd clivane
 python3 clivane.py selftest        # 21/21 checks, runs in seconds
 ```
+
+Or install the `clivane` command with pip:
+
+```bash
+pip install git+https://github.com/jawaadalah/clivane
+clivane forge your_module.py --out your-cli
+```
+
+The full selftest suite runs from a repo checkout — after cloning, run `python3 selftest.py`.
 
 ### Path 1 — forge a Python module
 
